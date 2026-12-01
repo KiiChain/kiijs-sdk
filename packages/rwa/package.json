@@ -1,6 +1,6 @@
 {
   "name": "@kiichain/kiijs-rwa",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "JS SDK for kiichain rwa",
   "author": "kiiglobal.io <dev@kiiglobal.io>",
   "license": "Apache-2.0",
