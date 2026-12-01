@@ -8,8 +8,15 @@ import { getAddress, isAddress } from 'ethers';
 export function Bech32ToHex(bechAddress: string): string | null {
   if (!bechAddress || typeof bechAddress !== 'string') return null;
 
-  const { prefix, data } = fromBech32(bechAddress);
+  let prefix: string;
+  let data: Uint8Array;
+  try {
+    ({ prefix, data } = fromBech32(bechAddress));
+  } catch {
+    return null;
+  }
   if (prefix !== 'kii') return null;
+  if (data.length !== 20) return null;
 
   const hex = getAddress(toHex(data));
   return hex;
