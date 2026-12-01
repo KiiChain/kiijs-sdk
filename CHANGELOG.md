@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1 (2026-12-01)
+
+## What's Changed
+* fix(utils): return null from Bech32ToHex on invalid bech32 input by @Acekingstar in https://github.com/KiiChain/kiijs-sdk/pull/72
+
+## New Contributors
+* @Acekingstar made their first contribution in https://github.com/KiiChain/kiijs-sdk/pull/72
+
+**Full Changelog**: https://github.com/KiiChain/kiijs-sdk/compare/v1.0.0...v1.0.1
+
 ## 1.0.0 (2026-11-12)
 
 ## What's Changed
